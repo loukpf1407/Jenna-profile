@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atopicare - Expert Peaux Atopiques</title>
+        <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Menu de navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">ATOPICARE</a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Accueil</a>
+                <a href="#produits">Produits</a>
+                <a href="about-us.html">Nous</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carousel Hero -->
+    <div class="carousel">
+        <div class="carousel-inner" id="carouselInner">
+<div class="carousel-slide" style="background-image: url('Images/Cream Skin.jpg');">                <div class="carousel-content">
+                    <h1>ATOPICARE</h1>
+                    <p>Votre peau mérite ce qu'il y a de plus doux</p>
+                    <a href="about-us.html" class="btn-carousel">Découvrir</a>
+                </div>
+            </div>
+            <div class="carousel-slide" style="background-image: url('Images/Eczéma.jpg');">
+                <div class="carousel-content">
+                    <h1>PEAUX ATOPIQUES</h1>
+                    <p>Des soins naturels pour apaiser et protéger</p>
+                    <a href="#produits" class="btn-carousel">Nos produits</a>
+                </div>
+            </div>
+            <div class="carousel-slide" style="background-image: url('Images/Crème zoom.jpg');">
+                <div class="carousel-content">
+                    <h1>98% NATUREL</h1>
+                    <p>Sans allergènes, sans compromis</p>
+                    <a href="about-us.html" class="btn-carousel">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+        <div class="carousel-nav">
+            <span class="carousel-dot active" onclick="goToSlide(0)"></span>
+            <span class="carousel-dot" onclick="goToSlide(1)"></span>
+            <span class="carousel-dot" onclick="goToSlide(2)"></span>
+        </div>
+    </div>
+
+    <!-- Section Best Sellers -->
+    <section class="section" id="produits">
+        <h2>Nos Best-Sellers</h2>
+        <div class="divider"></div>
+        
+        <div class="bestsellers-grid">
+            <!-- Produit 1: Spray Hydratation -->
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('Images/Brume hydratante.png');"></div>
+                <div class="product-info">
+                    <h3>Spray Hydratation</h3>
+                    <p>Brume hydratante avant votre routine skincare. Prépare et apaise la peau instantanément avec de l'eau thermale et de l'acide hyaluronique.</p>
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(247 avis)</span>
+                    </div>
+                    <div class="product-price">10€</div>
+                    <a href="#" class="btn-product">Acheter maintenant</a>
+                </div>
+            </div>
+            
+            <!-- Produit 2: Sérum Anti-Rougeurs -->
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('Images/Sérum anti-rougeurs.png');"></div>
+                <div class="product-info">
+                    <h3>Sérum Anti-Rougeurs</h3>
+                    <p>Concentré apaisant aux actifs botaniques. Réduit visiblement les rougeurs et renforce la barrière cutanée en 7 jours. Apaise nettement les rougeurs.</p>
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(389 avis)</span>
+                    </div>
+                    <div class="product-price">12€</div>
+                    <a href="#" class="btn-product">Acheter maintenant</a>
+                </div>
+            </div>
+            
+            <!-- Produit 3: Crème Riche Eczéma -->
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('Images/Crème riche eczéma.png');"></div>
+                <div class="product-info">
+                    <h3>Crème Riche Eczéma</h3>
+                    <p>Soin ultra-nourrissant spécial peaux atopiques. Formule enrichie en céramides et beurre de karité pour un soulagement durable.</p>
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(512 avis)</span>
+                    </div>
+                    <div class="product-price">14€</div>
+                    <a href="#" class="btn-product">Acheter maintenant</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="section">
+        <div class="founder-section">
+            <div class="founder-image" style="background-image: url('Images/Jenna.png');"></div>
+            <div class="founder-content">
+                <h3>Jenna Fontaneau</h3>
+                <p><strong>32 ans • Experte skincare depuis 10 ans</strong></p>
+                <p>Bordelaise passionnée par la dermocosmétique, j'ai créé Atopicare après avoir moi-même souffert d'eczéma atopique pendant des années.</p>
+                <p>Mon approche ? Des formules naturelles, ultra-douces et scientifiquement prouvées. Chaque produit est pensé pour respecter l'équilibre fragile des peaux sensibles.</p>
+                <p>Aujourd'hui, je mets toute mon expertise au service de milliers de personnes qui, comme moi, cherchent des solutions efficaces et naturelles pour leur peau.</p>
+                <p style="font-style: italic; color: #c9a88a; margin-top: 20px;">"Votre peau mérite le meilleur. Et le meilleur, c'est la douceur."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section">
+        <div class="testimonials-section">
+            <h2>Ils nous font confiance</h2>
+            <div class="divider"></div>
+            
+            <div class="testimonials-carousel">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Enfin un produit qui respecte ma peau ! Le sérum anti-rougeurs a littéralement changé ma vie. Plus de démangeaisons, plus de plaques rouges. Je recommande à 100%."</p>
+                        <p class="testimonial-author">Marie L.</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"J'utilise la crème riche depuis 3 mois et ma peau n'a jamais été aussi apaisée. Texture incroyable, absorption rapide, et surtout : zéro réaction allergique !"</p>
+                        <p class="testimonial-author">Sophie D.</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★</div>
+                        <p class="testimonial-text">"Le spray hydratation est devenu indispensable dans ma routine. Parfait pour calmer les irritations instantanément. Mon dermato m'a même demandé quelle marque j'utilisais !"</p>
+                        <p class="testimonial-author">Anonyme</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Après 5 ans de galère avec mon eczéma, j'ai enfin trouvé LA solution. Atopicare c'est de la qualité, de l'efficacité et de la bienveillance. Merci Jenna !"</p>
+                        <p class="testimonial-author">Thomas B.</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Ma fille de 8 ans souffrait d'atopie depuis sa naissance. Depuis qu'on utilise Atopicare, ses crises ont diminué de 80%. Je suis tellement reconnaissante."</p>
+                        <p class="testimonial-author">Claire M.</p>
+                    </div>
+                </div>
+                <div class="testimonials-dots">
+                    <span class="testimonial-dot active" onclick="goToTestimonial(0)"></span>
+                    <span class="testimonial-dot" onclick="goToTestimonial(1)"></span>
+                    <span class="testimonial-dot" onclick="goToTestimonial(2)"></span>
+                    <span class="testimonial-dot" onclick="goToTestimonial(3)"></span>
+                    <span class="testimonial-dot" onclick="goToTestimonial(4)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<footer id="contact" class="atopicare-footer">
+    <div class="footer-wrapper">
+        
+        <div class="footer-section brand">
+            <h2 class="footer-logo">Atopicare</h2>
+            <p>Le soin des peaux atopiques, inspiré par la nature et guidé par la douceur.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-section contact-grid">
+            <div class="contact-card">
+                <i class="fa-regular fa-envelope"></i>
+                <div>
+                    <span>Contactez-nous</span>
+                    <a href="mailto:contact@atopicare.fr">contact@atopicare.fr</a>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <span>Nous joindre</span>
+                    <a href="tel:+33612345678">06 12 34 56 78</a>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <span>Localisation</span>
+                    <p>Bordeaux, France</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-legal">
+        <div class="line"></div>
+        <p>© 2026 Atopicare — Douceur & Protection — <a href="#">Mentions légales</a></p>
+    </div>
+</footer>
+
+    <script>
+        // Carousel Hero
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const dots = document.querySelectorAll('.carousel-dot');
+        
+        function goToSlide(index) {
+            currentSlide = index;
+            const carouselInner = document.getElementById('carouselInner');
+            carouselInner.style.transform = `translateX(-${currentSlide * 100}%)`;
+            
+            dots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === currentSlide);
+            });
+        }
+        
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slides.length;
+            goToSlide(currentSlide);
+        }
+        
+        // Auto-scroll carousel every 5 seconds
+        setInterval(nextSlide, 5000);
+        
+        // Testimonials Carousel
+        let currentTestimonial = 0;
+        const testimonials = document.querySelectorAll('.testimonial-card');
+        const testimonialDots = document.querySelectorAll('.testimonial-dot');
+        
+        function goToTestimonial(index) {
+            currentTestimonial = index;
+            const track = document.getElementById('testimonialsTrack');
+            track.style.transform = `translateX(-${currentTestimonial * 100}%)`;
+            
+            testimonialDots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === currentTestimonial);
+            });
+        }
+        
+        function nextTestimonial() {
+            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+            goToTestimonial(currentTestimonial);
+        }
+        
+        // Auto-scroll testimonials every 6 seconds
+        setInterval(nextTestimonial, 6000);
+    </script>
+</body>
+</html>
